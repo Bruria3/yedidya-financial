@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+server/.env
+server/data/
+.herenow/
+.agents/
+promo-video/
+*.log

@@ -1,0 +1,17 @@
+{
+  "name": "yedidya-financial",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently -n site,api -c blue,green \"npm run dev --prefix client\" \"npm run dev --prefix server\"",
+    "dev:all": "concurrently -n site,api,studio -c blue,green,magenta \"npm run dev --prefix client\" \"npm run dev --prefix server\" \"npm run dev --prefix promo-video\"",
+    "studio": "npm run dev --prefix promo-video",
+    "build": "npm run build --prefix client",
+    "start": "npm run build && npm run start --prefix server",
+    "preview": "npm run start --prefix server",
+    "render:promo": "npm run render --prefix promo-video"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
